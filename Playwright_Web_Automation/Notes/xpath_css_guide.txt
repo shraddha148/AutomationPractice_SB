@@ -1,0 +1,85 @@
+There are two types of xpath:
+1. absolute xpath : complete path to identify the element 
+    e.g : /html/body/div[1]/div/div/main/article/div/div/div[2]/section[1]/div/form/div[2]/input
+ 
+2. relative xpath : focused on a specific attribute of the element to identify the element. 
+    e.g.  syntax - //tagname[@attribute='value'] 
+    ->    //input[@name='username']
+    ->    //input[@data-testid="remember-me"]
+ 
+    # XPath methods
+    1. text method(): when an element has only text to identify, then we can use the `text` method. 
+         e.g   //tagname[text()='text value']
+              //button[text()='Log in']
+              //h1[text()="Dummy Ticket Booking Website"]
+ 
+    2. contains method() : contains method: identify the element by their partial attribute value or partial text value. 
+       e.g.  //tagname[contains(@attribute, 'partial value')]
+             //input[contains(@placeholder, "Enter N")]
+ 
+             // In the case of multiple matching elements, we can use indexing. 
+             // (//input[contains(@placeholder, "Enter")])[1]
+ 
+       e.g //tagname[contains(text(), 'partial')] 
+           //h1[contains(text(), 'Playwright Practice')]
+           //button[contains(text(), 'Upload Single')]
+ 
+ 
+Advance XPath Methods:
+1. parent : in this method, we identify the parent element with a reference to the child element. 
+             e.g //ref_tagname[@attribute='value']/parent::tar_tagname[@attribute='value']
+             ->  //table[@id="paginationTable"]//td[text()='Seattle']/parent::tr
+             -> //td[text()='New York']/parent::tr
+ 
+2. ancestor: in this method, we will identify the grandparent element with the help of the child element. 
+             e.g //ref_tagname[@attribute='value']/ancestor::tar_tagname[@attribute='value']
+             -> //td[text()='New York']/ancestor::table[@id="paginationTable"]
+ 
+3. preceding : method will identify all the elements which are available above the reference element.
+                e.g //ref_tagname[@attribute='value']/preceding::tar_tagname[@attribute='value']
+                -> //input[@id='male']/preceding::input[@id='name']
+ 
+ 
+4. preceding-sibling: in this method, we will identify the sibling element 
+                      which is above the reference element same family under one parent
+                e.g //ref_tagname[@attribute='value']/preceding-sibling::tar_tagname[@attribute='value']
+                -> //td[text()='Mobile']/preceding-sibling::td[text()='Jordan']
+5. following:  method will identify all the elements which are available below the reference element.
+               -> e.g //ref_tagname[@attribute='value']/following::tar_tagname[@attribute='value']
+               -> //input[@id='male']/following::input[@name="alternateDate"]
+ 
+6. following-sibling : in this method, we will identify the sibling element 
+                      which is below to the reference element,  in same family under one parent
+                 e.g //ref_tagname[@attribute='value']/following-sibling::tar_tagname[@attribute='value']
+                  -> //td[text()='Mobile']/following-sibling::td[text()='Toronto']
+
+Note - / and // in advance xpath
+             -> //td[text()='New York']/tr[@id="table"]           >> / selects a direct child
+             -> //td[text()='New York']//tr[@id="table"]          >> // selects a descendant at any level (child or grandchild or greatgrandchild)
+
+
+#####################################
+CSS Selector:
+1. With class name : when any particular element has a class name, we can identify it with the dot and a class name. 
+              -> tagname.classname
+                 -> header.fb-top
+
+              -> .classname
+                  -> .fb-top
+                  
+              -> .class1.class2.class3
+                 -> .oxd-input.oxd-input--focus
+
+2. With ID : if there is an ID, we can use #ID to identify the element. 
+              -> #login-username
+              -> input#login-password
+
+3. With attribute : if we have any unique attribute to the element, we can write a CSS selector for the same. 
+              -> [attribute=vaalue]
+              -> [data-testid="login-username"]
+              -> input[data-testid="login-username"]
+              -> button[data-testid="login-button"]
+              
+4. With navigation -> 
+               -> header.fb-top > div > h1
+               -> header.fb-top div  h1

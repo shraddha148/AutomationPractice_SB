@@ -2,6 +2,7 @@
 
 // 1. Reverse a String using built-in methods
 const str1 = "Shraddha";
+console.log(str1.split(""))
 const reverseStr1 = str1.split("").reverse().join("");
 
 console.log("1. Reversed String:", reverseStr1);

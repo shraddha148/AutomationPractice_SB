@@ -33,6 +33,10 @@ export default defineConfig({
     trace: 'on',
     video: 'on',
     screenshot: 'on',
+    launchOptions: {
+      slowMo: 1000
+    }
+
   
     },
   /* Configure projects for major browsers */
