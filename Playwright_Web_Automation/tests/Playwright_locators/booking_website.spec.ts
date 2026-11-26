@@ -18,5 +18,6 @@ test.describe("Automation using Playwright", () => {
         const flight = page.locator('.fb-flight').filter({hasText: '18:00'}).first();
         await expect(flight).toBeVisible();
         await flight.getByTestId('select-flight').click();
+        await page.close()
     });
 });
