@@ -43,6 +43,3 @@ test.describe('@action Playwright Action Automation Code', () => {
 
     })
 });
-
-
-//command to run @tag test case - test("@smoke Smoke Test")

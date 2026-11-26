@@ -140,3 +140,11 @@ var Q = 20
 console.log(++Q) // pre increment // 21
 
 // Decrement try by your self.
+
+console.log("#####################################")
+console.log("Ternary Operator")
+// condition ? output1 : output2 
+var x1 = 90
+var y1 = 80
+var result = x1 > y1 ? x1 : y1  //result = 90
+console.log("result :", result) 

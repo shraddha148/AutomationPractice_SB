@@ -78,21 +78,21 @@ console.log("7. Concatenated String:", str7.concat(" ", str8));
 
 // 8. Find All Duplicate Characters in a String
 const str9 = "programming";
-const charCount9 = {};
-let duplicateChars9 = "";
+const charCount = {};
+let duplicateChars = "";
 
 for (const char of str9) {
-    charCount9[char] = (charCount9[char] || 0) + 1;
+    charCount[char] = (charCount[char] || 0) + 1;
 }
 
-for (const char in charCount9) {
-    if (charCount9[char] > 1) {
-        duplicateChars9 += char + " ";
+for (const char in charCount) {
+    if (charCount[char] > 1) {
+        duplicateChars += char + " ";
     }
 }
 
-console.log("8. Character Counts:", charCount9);
-console.log("   Duplicate Characters:", duplicateChars9.trim());
+console.log("8. Character Counts:", charCount);
+console.log("   Duplicate Characters:", duplicateChars.trim());
 
 
 // 9. Compress a String

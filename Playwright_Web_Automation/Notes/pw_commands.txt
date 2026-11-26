@@ -1,0 +1,77 @@
+# Runs the end-to-end tests.
+-> npx playwright test
+
+-> npx playwright test --ui
+Starts the interactive UI mode.
+
+-> npx playwright test --project=chromium
+# Runs the tests only on Desktop Chrome.
+
+-> npx playwright test example
+# Runs the tests in a specific file.
+
+->npx playwright test --debug
+# Runs the tests in debug mode.
+
+-> npx playwright codegen
+# Auto generate tests with Codegen.
+
+# We suggest that you begin by typing:
+
+-> npx playwright test
+
+# command to execute the automation code
+-> npx playwright test --project=chromium --headed --workers=1
+
+
+# Execute code and generate an HTML report. Start with this. 
+  -> Open integrated terminal in your Playwright-automation folder. 
+  -> Go to your Playwright-automation folder. 
+     -> Right-click on the folder and choose the option 
+        "Open in integrated terminal." 
+     -> it will Open Git terminal in Playwright-automation folder 
+  -> Run Below command to execute all the test cases that we have created 
+  -> `npx playwright test`
+  -> It will execute the code in headless mode with all available browsers. 
+  -> This case will again execute against each different browser. 
+  -> Execution is done. It will generate an HTML report. 
+  -> Auto-launch the HTML report and browser. 
+
+  -> It does not launch the report. We can launch the report with the help of the command below. 
+  -> `npx playwright show-report`
+
+
+#############################
+# Enable and configure the video and Taceviwer with your HTML report. 
+-> Go to your playwright.config.ts file. 
+-> Go to your use section in the config file. 
+-> Update these properties in config. 
+
+use: {
+    trace: 'on',
+    video: 'on',
+    screenshot: 'on'
+  },
+
+-> execute your test cases from the terminal, and the videos and trash 
+   will be attached to the HTML report.
+
+-> npx playwright test 
+-> It will execute all the test cases and generate an HTML report along with the test results and video recording. 
+
+######################################
+// Record your automation script with Codegen. 
+
+-> Open your Git terminal in the Playwright-automation folder. 
+-> Run the command below to launch the codegen tool. 
+   -> npx playwright codegen
+
+-> codege will launch a browser as well as a code instructor. 
+-> You can perform a step on a browser, and it will start recording the script in the code inspector. 
+-> Once you are done, click on Stop Recording. 
+   Copy content from the code inspector and execute it. 
+
+
+#######################################################
+run playwrighttest with tags - test("@sanity Sanity Test of Accounts", async({page})=>{})
+npx playwright test <file path> --grep '@sanity' --project='chromium' --headed
