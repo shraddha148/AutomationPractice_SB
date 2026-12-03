@@ -9,6 +9,7 @@ Two types of data types:
     4. null
     5. undefined
     6. bigint
+    7. symbol
 
 2. Non-primitive: Non-primitive data types are those data types that are mutable in nature 
                   and can hold multiple values at a time. 

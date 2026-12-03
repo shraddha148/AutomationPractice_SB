@@ -73,5 +73,15 @@ use: {
 
 
 #######################################################
-run playwrighttest with tags - test("@sanity Sanity Test of Accounts", async({page})=>{})
-npx playwright test <file path> --grep '@sanity' --project='chromium' --headed
+# Execute playwright test with specifi tag - 
+test("@sanity Sanity Test of Accounts", async({page})=>{ ... });
+ -> npx playwright test <file path> --grep '@sanity' --project='chromium' --headed
+
+ # Execute the test case for a specific tag. 
+-> npx playwright test --grep @smoke
+
+# Command to execute the test case with the tag or condition 
+-> npx playwright test --grep "@smoke|@sanity"
+
+# Just second: command to execute the test case with the And condition
+-> npx playwright test --grep "(?=.*@smoke)(?=.*@sanity)" 
