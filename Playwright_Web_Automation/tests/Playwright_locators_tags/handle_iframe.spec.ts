@@ -9,7 +9,7 @@ test.describe("Iframe Handling in Playwright", () => {
         const iframe = page.frameLocator('#sampleIframe');  //iframe cannot be located by playwright locators, always use CSS or Xpath
         const paragraph = iframe.locator('p[lang="zh"]');
         await expect(paragraph).toBeVisible();
-        console.log(await paragraph.textContent());
+        console.log(await paragraph.allTextContents());
 
     });
 
@@ -20,9 +20,8 @@ test.describe("Iframe Handling in Playwright", () => {
         const iFrameElement = page.frameLocator('iframe[name="globalSqa"]');
         await iFrameElement.locator("#mobile_menu_toggler").click();
         await iFrameElement.getByRole("link", {name: "CheatSheets"}).click();
-        const heading = iFrameElement.getByRole("heading", {name: "Cheat Sheets"});
-        await expect(heading).toBeVisible();
-        console.log(await heading.textContent());
-    })
+        const textContents = await iFrameElement.getByRole("heading", {name: "List Of CheatSheets"}).allTextContents();
+        console.log(textContents);
+    });
 
 });

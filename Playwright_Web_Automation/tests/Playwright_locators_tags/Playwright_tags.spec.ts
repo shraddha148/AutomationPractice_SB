@@ -122,7 +122,12 @@ test.describe('@action Playwright Action Automation Code', () => {
         await page.goto('https://sqatools.in/automation-practice-page/');
         const username1 = page.locator('#username');
         await username1.fill('shraddha@gmail.com');
-        await username1.press('controlorMeta + C');
+        await username1.press('Meta+A'); // Select all text ; use either "Meta+A" or "ControlOrMeta+A" for macOS
+        await username1.press('Meta+C'); // Copy text
+
+        const address1 = page.locator('#address');
+        await address1.fill(''); // Clear the field
+        await address1.press('ControlOrMeta+V'); // Paste text 
     });
 
 });
