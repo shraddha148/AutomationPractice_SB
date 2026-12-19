@@ -5,6 +5,7 @@ import {test, expect} from '@playwright/test'
 test.describe("Playwright locators :", async()=> {
     test("getByRole() Method", async({page})=> {
         await page.goto("https://testautomationpractice.blogspot.com/p/playwrightpractice.html")
+        
         const btn = page.getByRole("button", {name:"Primary Action"})
         console.log(await btn.isVisible())
         await expect(btn).toBeVisible()

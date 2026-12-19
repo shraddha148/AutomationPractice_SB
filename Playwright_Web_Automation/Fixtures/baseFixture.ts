@@ -11,7 +11,7 @@ export const test = base.extend<MyFixtures>({
             username: 'testuser',
             password: 'Test@123'
         };
-        await use(userCred);
+        await use(userCred);    //$$  heart of the fixture, before use is setup and after use is teardown
         console.log("Test completed");
     },
 

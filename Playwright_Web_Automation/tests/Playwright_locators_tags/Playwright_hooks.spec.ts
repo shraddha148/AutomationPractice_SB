@@ -1,6 +1,6 @@
 /* There are 4 types of hooks in PW - beforeAll, afterAll, beforeEach, afterEach
 /execution order of hooks and tests in a describe block`
-before All
+before All //runs once before all tests in the test suite
         - before each
              - test 1
         - after each

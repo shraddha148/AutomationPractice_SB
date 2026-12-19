@@ -18,11 +18,11 @@ console.log("------------Single Inheritance-----------------");
 //Single Inheritance
 //Parent class/ base class
 class BankAccount {
-    balance : number;
-    constructor(balanceAmount: number) { 
+    balance : number;  //balance is a variable of type number which is a property of the class BankAccount
+    constructor(balanceAmount: number) {      //constructor is a method which is called when an object of the class is created. It is used to initialize the properties of the class.
         this.balance = balanceAmount; //1000
     }
-    Deposite(amount : number){
+    Deposite(amount : number){            
         this.balance += amount;     //1000 + 500 = 1500
         console.log("Amount Credited: ", amount);
     }
