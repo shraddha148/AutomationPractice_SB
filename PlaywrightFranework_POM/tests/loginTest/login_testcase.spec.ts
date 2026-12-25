@@ -1,7 +1,7 @@
 import {test} from '../../fixtures/baseFixture'
 import * as TD from '../../TestData/testData'
 
-test.describe("Login Feature Test cases", async()=> {
+test.describe("Login Feature Test cases", ()=> {
     //test.setTimeout(120_000)
     test("Login with valid credentials ", async({PManage})=> {
         await PManage.loginpage.navigate(TD.BankWebsite.url)
@@ -18,7 +18,7 @@ test.describe("Login Feature Test cases", async()=> {
         await PManage.loginpage.Login(
             TD.BankWebsite.invalidCred.customeID,
             TD.BankWebsite.invalidCred.password,
-            ''
+            TD.BankWebsite.invalidCred.otp
         )
         const errorMessage = await PManage.loginpage.getLoginErrorMessage()
         test.expect(errorMessage).toContain(TD.BankWebsite.invalidCred.errorMessage)

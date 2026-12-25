@@ -26,11 +26,14 @@ export const test = base.extend<TestFixtures, WorkerFixtures>({
         const page = await context.newPage()
         const PM = new PageManager(page)
         await PM.loginpage.navigate(TD.BankWebsite.url)
-        await PM.loginpage.login(
+        await PM.loginpage.Login(
             TD.BankWebsite.customeID,
             TD.BankWebsite.password,
+            TD.BankWebsite.otp
         )
         await PM.loginpage.loginWithOTP(TD.BankWebsite.otp)
         await use(PM)
+        // Teardown
+        await context.close()
     }, {scope: 'worker'}]
 })
