@@ -1,0 +1,55 @@
+API Testing :
+
+API : Application Programming interface
+
+Application Layer (UI)
+      |
+Business Layer (API)
+      |
+Data Base Layer(DB)
+
+
+Types of API 
+1. REST API: 
+usage : Mobile App, WebApp and small application.
+- Use the standard HTTP methods: GET, POST, PUT, PATCH, and DELETE, and it can easily cache and scale.
+
+2. SOAP API: 
+Usage - Interprise application: Banking, Insurance, BFSI Application.
+it follows strict standard and protocol with heavy built-in security and error handling
+
+# API in terms of usage 
+# 1. - Free API : Weather forecasting 
+# 2. - Partner API : 
+       # Partner APIs: Is Swiggy partnered with Google Map? 
+# 3. - Subscription-based API
+       # So, Anthropic API, ChatGPT API, and many other API-based services 
+
+# API in terms of authentication 
+1. API without auth 
+2. API with token-based authentication 
+3. API with basic authentication as username/password 
+
+
+#######################
+HTTP methods to connect with an API 
+1. get : Get method: retry the information from the API or database. 
+2. post : The POST method helps us to create a new entry in the database. 
+3. put : Put method: help us to create a new entry as well as update the existing entries of any of the existing data. 
+4. patch : Batch method helps us to update this one specific property of existing data. 
+5. delete : The delete method helps us to delete the data from the server. 
+
+# API status code 
+1. Informational responses (100 – 199)
+2. Successful responses (200 – 299)
+3. Redirection messages (300 – 399)
+4. Client error responses (400 – 499)
+5. Server error responses (500 – 599)
+
+# Restfull Free API
+
+
+https://api.restful-api.dev/objects
+https: protocol
+api.restful-api.dev : server
+/objects : end points
