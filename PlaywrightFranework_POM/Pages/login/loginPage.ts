@@ -6,7 +6,7 @@ export class loginPage extends LoginLocators {
         super(page);
     }
     
-    async Login(userID: string, password: string, captchaAnswer: string) {
+    async login(userID: string, password: string, captchaAnswer: string) {
         await this.userIDfield.fill(userID);
         await this.passwordField.fill(password);
         await this.captchaAnswerField.fill(captchaAnswer);

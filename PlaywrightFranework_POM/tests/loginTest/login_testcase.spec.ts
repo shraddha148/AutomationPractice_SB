@@ -5,7 +5,7 @@ test.describe("Login Feature Test cases", ()=> {
     //test.setTimeout(120_000)
     test("Login with valid credentials ", async({PManage})=> {
         await PManage.loginpage.navigate(TD.BankWebsite.url)
-        await PManage.loginpage.Login(
+        await PManage.loginpage.login(
             TD.BankWebsite.customeID,
             TD.BankWebsite.password,
             TD.BankWebsite.otp,
@@ -15,7 +15,7 @@ test.describe("Login Feature Test cases", ()=> {
 
     test("Login with invalid credentials ", async({PManage})=> {
         await PManage.loginpage.navigate(TD.BankWebsite.url)
-        await PManage.loginpage.Login(
+        await PManage.loginpage.login(
             TD.BankWebsite.invalidCred.customeID,
             TD.BankWebsite.invalidCred.password,
             TD.BankWebsite.invalidCred.otp
