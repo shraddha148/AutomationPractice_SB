@@ -13,7 +13,9 @@ type WorkerFixtures = {
 export const test = base.extend<TestFixtures, WorkerFixtures>({
     // Fixture 1 with test scope 
     PManage: async({page}, use)=> {
+        //setup
         const PM = new PageManager(page)
+        //provide fixture to the test
         await use(PM)
         // teardown
         await page.waitForTimeout(3_000)
